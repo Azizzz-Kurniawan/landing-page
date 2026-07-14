@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBin - Masa Depan Pengelolaan Sampah Cerdas</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',    
+                            primary: '#059669', 
+                            secondary: '#0d9488', 
+                            light: '#f8fafc'    
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-brand-light text-slate-800 antialiased">
+
+    <!-- 1. HEADER & NAVIGATION BAR -->
+    <header class="fixed top-0 left-0 right-0 bg-white/80 backdrop-blur-md z-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-brand-primary rounded-xl flex items-center justify-center shadow-lg shadow-brand-primary/20">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+                </div>
+                <span class="text-xl font-bold tracking-tight text-brand-dark">Smart<span class="text-brand-primary">Bin</span></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#masalah" class="hover:text-brand-primary transition">Masalah</a>
+                <a href="#fitur" class="hover:text-brand-primary transition">Fitur Utama</a>
+                <a href="#cara-kerja" class="hover:text-brand-primary transition">Cara Kerja</a>
+                <a href="#manfaat" class="hover:text-brand-primary transition">Manfaat</a>
+            </nav>
+            <div>
+                <a href="#gabung" class="bg-brand-dark text-white text-sm font-semibold px-5 py-2.5 rounded-xl hover:bg-slate-800 transition shadow-sm">Coba Sekarang</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 max-w-xl">
+                <div class="inline-flex items-center gap-2 bg-emerald-50 text-brand-primary text-xs font-semibold px-3 py-1.5 rounded-full border border-emerald-100">
+                    <span>✨</span> Technopreneurship MVP Project
+                </div>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-brand-dark tracking-tight leading-tight">
+                    Masa Depan Pengelolaan Sampah Dimulai dari Sini.
+                </h1>
+                <p class="text-lg text-slate-600 leading-relaxed">
+                    Ubah kebiasaan lama menjadi otomatis. SmartBin hadir dengan teknologi pemilahan cerdas berbasis sensor untuk lingkungan yang lebih bersih tanpa repot.
+                </p>
+                <div class="pt-4 flex flex-col sm:flex-row items-center gap-4">
+                    <a href="#gabung" class="w-full sm:w-auto bg-brand-primary hover:bg-emerald-700 text-white font-semibold px-8 py-4 rounded-xl text-center shadow-lg shadow-brand-primary/20 transition-all transform hover:-translate-y-0.5">
+                        Menjadi Pengguna Awal — Gratis
+                    </a>
+                    <a href="#fitur" class="w-full sm:w-auto text-slate-600 hover:text-brand-dark font-medium text-center py-3 px-6 transition">
+                        Pelajari Fitur &rarr;
+                    </a>
+                </div>
+            </div>
+            
+            <!-- GAMBAR PROTOTYPE YANG COCOK -->
+            <div class="relative flex justify-center">
+                <div class="absolute inset-0 bg-gradient-to-tr from-brand-primary/10 to-brand-secondary/10 rounded-3xl blur-3xl -z-10"></div>
+                <div class="w-full max-w-md bg-white p-4 rounded-3xl shadow-xl border border-slate-100 overflow-hidden">
+                    <img src="bin.jpg" alt="Ilustrasi Konsep IoT SmartBin MVP" 
+                         class="w-full h-72 object-cover rounded-2xl shadow-inner">
+                    <div class="p-4 text-center">
+                        <span class="text-xs text-slate-400 font-medium tracking-wider uppercase">Ilustrasi Konsep IoT SmartBin MVP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. THE PROBLEM SECTION -->
+    <section id="masalah" class="py-20 bg-white border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-xs font-bold text-brand-primary tracking-widest uppercase">Identifikasi Masalah</h2>
+                <p class="text-3xl font-bold text-brand-dark tracking-tight">Tantangan Besar di Balik Tumpukan Sampah Kita</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-brand-light border border-slate-100 space-y-4">
+                    <div class="w-12 h-12 bg-red-50 text-red-600 rounded-xl flex items-center justify-center font-bold text-lg">01</div>
+                    <h3 class="text-xl font-bold text-brand-dark">Kategori Salah Kamar</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        Banyak masyarakat yang masih keliru atau kurang sadar saat membuang sampah pada kategori yang disediakan secara manual.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-brand-light border border-slate-100 space-y-4">
+                    <div class="w-12 h-12 bg-red-50 text-red-600 rounded-xl flex items-center justify-center font-bold text-lg">02</div>
+                    <h3 class="text-xl font-bold text-brand-dark">Sampah Tercampur</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        Sampah organik dan anorganik yang tercampur menyulitkan proses daur ulang serta meningkatkan biaya operasional lanjutan.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-brand-light border border-slate-100 space-y-4">
+                    <div class="w-12 h-12 bg-red-50 text-red-600 rounded-xl flex items-center justify-center font-bold text-lg">03</div>
+                    <h3 class="text-xl font-bold text-brand-dark">Minimnya Fasilitas Pintar</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        Belum adanya fasilitas interaktif di ruang publik atau kampus yang mempermudah proses pemilahan secara instan dan instinktif.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. THE SOLUTION & FEATURE -->
+    <section id="fitur" class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <p class="text-3xl font-bold text-brand-dark tracking-tight">SmartBin Solusi Otomatis Masa Kini</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 space-y-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-emerald-50 text-brand-primary rounded-xl flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark">Deteksi Jenis Otomatis</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Sensor cerdas langsung membaca karakteristik objek untuk mengelompokkan jenis sampah organik atau anorganik dalam hitungan detik.
+                    </p>
+                    <div class="pt-2 border-t border-slate-50 text-xs text-brand-primary font-semibold">
+                        &check; Mengurangi kesalahan pemilahan
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 space-y-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-emerald-50 text-brand-primary rounded-xl flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark">Pemilahan Akurat dengan Servo</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Mekanisme motor servo yang responsif otomatis mengarahkan sampah langsung masuk ke kompartemen wadah yang sesuai tanpa sentuhan manual.
+                    </p>
+                    <div class="pt-2 border-t border-slate-50 text-xs text-brand-primary font-semibold">
+                        &check; Mempermudah & hemat tenaga
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 space-y-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-emerald-50 text-brand-primary rounded-xl flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark">Indikator Respons Real-Time</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Layar LED/LCD interaktif langsung memunculkan informasi konfirmasi hasil klasifikasi jenis sampah pasca-deteksi secara transparan.
+                    </p>
+                    <div class="pt-2 border-t border-slate-50 text-xs text-brand-primary font-semibold">
+                        &check; Media edukasi yang transparan
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. HOW IT WORKS -->
+    <section id="cara-kerja" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-3xl font-bold text-brand-primary tracking-widest uppercase">Alur Kerja</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-12 relative">
+                <div class="text-center space-y-3 relative">
+                    <div class="w-12 h-12 bg-brand-dark text-white rounded-full mx-auto flex items-center justify-center font-bold shadow-md">1</div>
+                    <h4 class="text-lg font-bold text-brand-dark">Masukkan Sampah</h4>
+                    <p class="text-slate-600 text-sm max-w-xs mx-auto">Cukup dekatkan sampah Anda ke area lubang tampung sensor deteksi SmartBin.</p>
+                </div>
+                <div class="text-center space-y-3 relative">
+                    <div class="w-12 h-12 bg-brand-primary text-white rounded-full mx-auto flex items-center justify-center font-bold shadow-md">2</div>
+                    <h4 class="text-lg font-bold text-brand-dark">Proses Otomatis</h4>
+                    <p class="text-slate-600 text-sm max-w-xs mx-auto">Sistem mendeteksi dan menggerakkan katup servo dalam waktu kurang dari 3 detik.</p>
+                </div>
+                <div class="text-center space-y-3 relative">
+                    <div class="w-12 h-12 bg-brand-secondary text-white rounded-full mx-auto flex items-center justify-center font-bold shadow-md">3</div>
+                    <h4 class="text-lg font-bold text-brand-dark">Terpilah Sempurna</h4>
+                    <p class="text-slate-600 text-sm max-w-xs mx-auto">Sampah tersalurkan dengan akurat ke kompartemen organik/anorganik tujuan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. BUSINESS VALUE -->
+    <section id="manfaat" class="py-20 bg-brand-dark text-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-4">
+                <h2 class="text-xs font-bold text-brand-primary tracking-widest uppercase">Nilai Bisnis & Dampak</h2>
+                <p class="text-3xl font-bold tracking-tight">Mengapa Fasilitas Umum & Kampus Anda Membutuhkan SmartBin?</p>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Kami memadukan efisiensi operasional dengan kepedulian lingkungan yang nyata untuk ekosistem tata kelola wilayah yang lebih asri.
+                </p>
+            </div>
+            <div class="space-y-6">
+                <div class="flex gap-4 items-start">
+                    <div class="p-2 bg-slate-800 rounded-lg text-brand-primary">&check;</div>
+                    <div>
+                        <h4 class="font-semibold text-lg">Efisiensi Biaya Operasional</h4>
+                        <p class="text-slate-400 text-sm">Menghilangkan biaya penyortiran sekunder secara manual di hilir pembuangan.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="p-2 bg-slate-800 rounded-lg text-brand-primary">&check;</div>
+                    <div>
+                        <h4 class="font-semibold text-lg">Mendukung Standarisasi Green Campus</h4>
+                        <p class="text-slate-400 text-sm">Membantu menaikkan nilai akreditasi instansi lewat penerapan teknologi berkelanjutan.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="p-2 bg-slate-800 rounded-lg text-brand-primary">&check;</div>
+                    <div>
+                        <h4 class="font-semibold text-lg">Edukasi Perilaku Masyarakat</h4>
+                        <p class="text-slate-400 text-sm">Menghadirkan pengalaman membuang sampah interaktif yang mengubah kebiasaan buruk.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CALL TO ACTION & FORM -->
+    <section id="gabung" class="py-20 bg-brand-light">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-8">
+            <div class="space-y-3">
+                <h2 class="text-3xl font-bold text-brand-dark tracking-tight">Jadilah Bagian dari Perubahan</h2>
+                <p class="text-slate-600 max-w-lg mx-auto text-sm leading-relaxed">
+                    Kami sedang memvalidasi konsep MVP ini untuk minimal 5 CALON PENGGUNA POTENSIAL UTAMA. Daftarkan instansi Anda untuk demo awal secara eksklusif!
+                </p>
+            </div>
+            
+            <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100 text-left max-w-md mx-auto">
+                <form action="#" method="POST" class="space-y-5" onsubmit="alert('Terima kasih atas ketertarikan Anda! Tim SmartBin akan menghubungi Anda untuk tahap validasi produk selanjutnya.'); return false;">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">Nama Lengkap</label>
+                        <input type="text" required class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:outline-none focus:border-brand-primary text-sm transition" placeholder="Contoh: Aziz Kurniawan">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">Alamat Email / No. WhatsApp</label>
+                        <input type="email" required class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:outline-none focus:border-brand-primary text-sm transition" placeholder="name@domain.com">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">Nama Instansi / Organisasi</label>
+                        <input type="text" required class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:outline-none focus:border-brand-primary text-sm transition" placeholder="Contoh: Universitas Muhammadiyah">
+                    </div>
+                    <button type="submit" class="w-full bg-brand-primary hover:bg-emerald-700 text-white font-semibold py-4 rounded-xl text-center shadow-md transition text-sm tracking-wide uppercase">
+                        Amankan Akses Awal Saya
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-white py-12 border-t border-slate-100 text-center text-xs text-slate-400 space-y-2">
+        <p class="font-semibold text-slate-600">SmartBin &copy; 2026 — Project Technopreneurship.</p>
+        <p>Program Studi Teknik Informatika — Fakultas Sains dan Teknologi</p>
+        <p>Universitas Muhammadiyah Kalimantan Timur</p>
+    </footer>
+
+</body>
+</html>
